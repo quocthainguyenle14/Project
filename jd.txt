@@ -1,0 +1,819 @@
+﻿    Weglot.initialize({
+        api_key: 'wg_23032330f69b74e69bba3814b3a70fb94'
+    });
+    window.dataLayer = window.dataLayer || [];
+    function gtag() {
+        dataLayer.push(arguments);
+    }
+    gtag("consent", "default", {
+        ad_storage: "denied",
+        ad_user_data: "denied", 
+        ad_personalization: "denied",
+        analytics_storage: "denied",
+        functionality_storage: "denied",
+        personalization_storage: "denied",
+        security_storage: "granted",
+        wait_for_update: 2000,
+    });
+    gtag("set", "ads_data_redaction", true);
+    gtag("set", "url_passthrough", true);
+  window.dataLayer = window.dataLayer || [];
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MGBLH9W');
+  Infrastructure &amp; CloudOps Engineer - OPSWAT  
+     .news-ticker-hidden {
+        opacity: 0;
+        transition: opacity 0.3s;
+    }
+     p.h3, .content-conclusion {
+        margin-top: 50px;
+    }
+           <div id="newsTicker" class="news-ticker bg-primary text-center text-pretty news-ticker-hidden d-none"
+        data-news-ticker-version="May 13, 2026 06:19">   Sending Logs, Alerts, and Telemetry Through a Data Diode   Find Out How      We utilize artificial intelligence for site translations, and while we strive for accuracy, they may not always be 100% precise. Your understanding is appreciated.                Blog    Careers    Support    Docs                                                    
+                            Platform
+                              <div
+				class="grid">  
+						MetaDefender Platform
+					   The MetaDefender Platform layers market leading technologies and products to create comprehensive cybersecurity solutions for critical IT and OT environments.    
+												MetaDefender Technology Stack
+												My OPSWAT Portal
+												My OPSWAT Central  Management
+												Performance
+												Deployments
+												Compliance
+												Visit our Labs
+											File Security
+												MetaDefender Core
+												MetaDefender ICAP Server
+											Storage Security
+												MetaDefender Storage Security
+											Cloud Security
+												MetaDefender Cloud
+												ICAP Cloud
+												Storage Cloud
+												Salesforce Cloud
+											Supply Chain Security
+												Portable Malware Scanning
+												Software Supply Chain
+											Network Detection & Response
+												MetaDefender NDR
+												MetaDefender InSights C2
+												MetaDefender InSights TI
+												MetaDefender InSights OSINT
+											Peripheral & Removable Media Protection
+												MetaDefender Kiosk
+												MetaDefender Media Firewall
+												MetaDefender Endpoint
+											Secure Access
+												My OPSWAT Central Management
+												MetaDefender Network Access Control
+											Zero-Day Detection
+												MetaDefender Aether
+												MetaDefender Aether for Cloud
+												MetaDefender Aether for Core
+												MetaDefender Threat Intelligence
+											Email Security
+												MetaDefender Email Gateway Security
+												MetaDefender Cloud Email Security
+											Managed File Transfer
+												MetaDefender Managed File Transfer (MFT)
+											OT and Cyber-Physical Systems
+												MetaDefender OT Security
+												MetaDefender OT Access
+												MetaDefender Industrial Firewall
+												MetaDefender Drive
+												MetaDefender Drive with Smart Touch
+											Cross Domain Solutions
+											Data Diodes & Security Gateways
+												MetaDefender Optical Diode
+												MetaDefender Unidirectional Security Gateway
+												MetaDefender Bilateral Security Gateway
+												MetaDefender Diode X
+											OEM Solutions
+												OESIS Framework
+											Portable Malware Scanning
+												MetaDefender Drive
+												MetaDefender Drive with Smart Touch
+                            Technology
+                            <div class="custom-nav d-flex nav-item-content rounded-bottom-4 bg-white card-light-shadow"
+     style="min-width: 856px; min-height: 508px"><div class="d-flex flex-column justify-content-end p-5 h-100 text-white"
+         style="width: 456px;
+                border-bottom-left-radius: inherit;
+                background: url(https://static.opswat.com/uploads/images/navigation/technology.webp) no-repeat center/cover"> Technology Center  Where OPSWAT Designs and Operates Its Core Security Engines  <a class="btn btn-primary d-inline-block"
+                   href="/technology-center"
+                   >
+                    Visit Technology Center
+											Technology Overview
+												Predictive Alin AI
+												Metascan™﻿ Multiscanning
+												Deep CDR™ Technology
+												File Type Detection™
+												Proactive DLP™
+												Adaptive Sandbox
+												Threat Intelligence
+												SBOM
+												File-Based Vulnerability Assessment
+												Country of Origin
+												Archive Extraction
+											Research Center
+                            Academy
+                            <div class="custom-nav d-flex nav-item-content rounded-bottom-4 bg-white card-light-shadow"
+     style="min-width: 856px; min-height: 508px"><div class="d-flex flex-column justify-content-end p-5 h-100 text-white"
+         style="width: 456px;
+                border-bottom-left-radius: inherit;
+                background: url(https://static.opswat.com/uploads/images/navigation/academy.webp) no-repeat center/cover">    MetaDefender Platform Bootcamp  A 3-day on-site bootcamp focused on mastering the practical application of MetaDefender Products, led by expert cybersecurity professionals.  <a class="btn btn-primary d-inline-block"
+                   href="/events/metadefender-platform-unleashed-exclusive-on-site-bootcamp"
+                   >
+                    Secure Your Seat Now
+											OPSWAT Academy Overview
+												About Academy
+												Certifications
+												Onsite Training
+												Resources
+											Partner Program
+												Scholarship Program
+												Authorized Training Program
+												CPE Credits by ISC2
+                            Services
+                              <div
+				class="grid">  
+						Customer Driven Services
+					   To ensure your success, we offer global 24x7 support to address your issues, professional services to guide your journey, training to master our products, and OPSWAT Academy to help build your cyber security expertise.    
+										Get Started
+											Services Overview
+											Technical Account Management
+											Professional Services
+												Managed My OPSWAT
+												Implementation Services
+											Training Services
+											Support
+												Contact Support
+												My OPSWAT Portal
+												Create a Case
+                            Partners
+                              <div
+				class="grid">  
+						Partner Programs
+					   OPSWAT has built a global partner network that enables us to deliver innovative, easy-to-use and affordable development tools and threat prevention solutions.    
+										Explore Our Network
+											OPSWAT Endpoint Security Certification
+												Certification Levels & Criteria
+												Certified Products
+											Channel Partners Program
+												Channel Program Application
+												Partner Portal
+												Channel Partner Locator
+											Technology Partners
+											OPSWAT Academy Partner Program
+												Scholarship Program
+												Authorized Training Program
+                            Resources
+                              <div
+				class="grid">  
+						Cybersecurity Resources
+					   Up-to-date datasheets, reports, whitepapers, case studies, and more from OPSWAT.    
+										Learn More
+																	Resource Center
+												Resource Library
+												Customer Success Stories
+												Datasheets
+												Resource Kits
+												White Papers
+												Videos
+												Technical Docs
+																	Events &amp; Webinars
+												In Person Events
+												Webinars
+												On-demand Webinars
+																	Research Center
+												Research Center Library
+												Deep CDR™ Technology Report
+												Anti-malware Market Share Report
+												Package Efficacy Report
+																	Free Tools
+												Free Tools Library
+												MetaDefender Access Free Trial
+												MetaDefender Endpoint
+												MetaDefender Aether Utilities
+												MetaDefender Cloud
+												OPSWAT File Security for Chrome
+												MetaDefender Plugin for TeamCity
+												MetaDefender Plugin for Jenkins
+												OPSWAT Security Score
+                            Company
+                            <div class="custom-nav d-flex nav-item-content rounded-bottom-4 bg-white card-light-shadow"
+     style="min-width: 856px; min-height: 508px"><div class="d-flex flex-column justify-content-end p-5 h-100 text-white"
+         style="width: 456px;
+                border-bottom-left-radius: inherit;
+                background: url(https://static.opswat.com/uploads/images/navigation/company.webp) no-repeat center/cover">     Discover Critical Infrastructure Protection at One of OPSWAT’s Global Experience Labs   <a class="btn btn-primary d-inline-block"
+                   href="/labs"
+                   >
+                    Explore Labs
+											About OPSWAT
+												Management Team
+												Compliance & Certifications
+												Made In The USA
+												Contact Us
+											News & Media Center
+												In the News
+												Press Releases
+											Customers
+											Careers
+												Open Positions
+												Cybersecurity Fellowship Program
+												Vietnam Internship Program
+												Hungary Internship Program
+	                         Get Started
+                       Home  /  
+                        Careers
+                      /  
+                        Open Positions
+                      /  
+                Infrastructure &amp; CloudOps Engineer
+                     Infrastructure &amp; CloudOps Engineer      
+                                                                    Vietnam
+                                Enterprise Platform
+                            Apply for This Job
+                            View all Opening Positions
+                                       OPSWAT  Protecting the World’s Critical Infrastructure       OPSWAT , a global leader in IT,  OT , and  ICS  critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life.      About the Role   The CTO Intelligence Hub is    OPSWAT   ’s internal data platform; a fleet of 20+ containerised applications running on AWS EC2 that deliver AI adoption analytics, financial intelligence, customer health scoring, sales leaderboards, and content generation to  OPSWAT  leadership and 590+ engineers worldwide. You will own the infrastructure layer that keeps this platform reliable, secure, and scalable.  This is a hands-on individual-contributor role. You will be the sole infrastructure owner on day one, working closely with the CTO and one AI Platform Architect to operationalise and evolve the system.   What You Will Own    AWS infrastructure:&nbsp;EC2 instances (eu-north-1), S3 buckets,    IAM    roles,    SSM   -based remote access (no SSH), security group allowlists across 8 global offices  Container orchestration:&nbsp;Docker Compose fleet of 20+ services with sequential startup chains, health monitoring, auto-rollback, and    OOM    prevention on memory-constrained instances  CI/CD pipeline:&nbsp;GitHub Actions workflows (centralized deploy-app.yml), S3 artifact rotation, per-service smart change detection, post-deploy health checks  Reverse proxy &amp;    SSO:   &nbsp;nginx routing, Cloudflare    SSL    termination, OAuth2 Proxy backed by Azure    AD    for single sign-on across all internal apps  Credential &amp; secrets management:&nbsp;OAuth token lifecycle (token-proxy auto-refresh), GitHub org secrets, PAT rotation,  SSM  Parameter Store, per-app .env files  Data pipeline operations:&nbsp;EC2 #3 (Fabric → Parquet → S3), daily cron jobs,    MSAL    token refresh, lockfile and resume logic  Observability &amp; incident response:&nbsp;health monitor (15-min cron), watchdog deep-checks, Telegram alerting, EC2 reboot recovery, Docker mount-corruption recovery  Security posture:&nbsp;network-level access controls, credential hygiene,    OPSEC    between corporate and personal identities    You Will Be a Strong Fit If You Have    3–6 years hands-on AWS experience (EC2, S3,  IAM ,  SSM  — not just console clicks)  Solid Docker and Docker Compose skills; you debug failed container starts at 2 am without fear  GitHub Actions: writing and maintaining multi-job workflows with secrets, artifacts, and matrix builds  Linux system administration (Ubuntu): cron, systemd, disk management, process investigation  Python scripting for ops tasks (deployment scripts, health checks, API automation)  nginx configuration: upstream proxying, path-based routing,  SSL   A security-first mindset: you default to least-privilege and always ask “what happens if this leaks?”    Nice to Have    Experience with Cloudflare (proxying,  SSL , DNS management)  Azure  AD  or OAuth2 Proxy familiarity  PostgreSQL administration  Experience operating ML/AI inference workloads  GitHub App development (JWT-based installation tokens)  Familiarity with Microsoft Fabric or Azure data services      OPSWAT is an equal opportunity employer. We celebrate diversity and are committed to providing an environment where equal employment opportunities are extended to all employees and applicants, free of discrimination and harassment of any type. All employment decisions are based on individual qualifications, job requirements, and business needs without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other category protected by federal, state, or local laws.  Recruiting Agencies: we do not accept unsolicited resumes from third party agencies for any of our open positions. To submit resumes for our jobs, there must be a recruiting contract approved by our legal team and endorsed by both parties. We are currently not accepting additional 3rd party agencies at this time.                 Related jobs     AI Engineer (Generative AI, LLM)   
+            Digital Transformation
+                                    Vietnam
+                                    Summary     OPSWAT , a global leader in IT,  OT , and  ICS  critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life.    The Position   OPSWAT is committed to harnessing the power of AI to drive meaningful advancements across all areas of our business .  We are currently seeking a highly skilled  AI Engineer (Middle Level)  to lead and support the development of AI-driven projects, with a key focus on integrating our in-house AI Insights go-to-market platform with various enterprise systems.  In this role, you will work closely with the  Digital Transformation Team, Customer Experience (CX) Team, and the Enterprise &amp; Data Team to integrate AI capabilities across CRM and other critical business platforms. This is a unique opportunity to be at the forefront of AI innovation within a global cybersecurity company, delivering impactful solutions that improve efficiency, intelligence, and customer outcomes.   What You Will Do    Development of AI Insights - Go-To-Market Platform:
+  Design, build, and evolve  AI Insights , OPSWAT’s in-house, AI-powered go-to-market platform built on CRM and enterprise data.  Architect and implement  multi-agent AI systems  that analyze GTM data to:
+  Identify customer buying intent, readiness, and deal momentum  Prioritize customer accounts and opportunities with clear, explainable reasoning  Detect pipeline risk, slippage, and growth opportunities across sales and marketing    Develop and maintain data pipeline to transform raw CRM data into decision-ready signals, metrics and insights used by AI agents.    Development of Chatbot Platform:
+  Design, build and maintain OPSWAT AI Assistant - our chatbot framework to build chatbot systems.  Continuously improve Agentic RAG, MCP services and data pipeline for enterprise data systems.  Fine-tune a custom LLM model with deep understanding of OPSWAT products and cybersecurity world.  Fine-tune SLM model for intention classification, agentic tool calling, etc.    Research &amp; Propose Innovative Solutions: exploring and implementing novel AI techniques and automation solutions.    What We Need From You    Bachelor's degree in Computer Science, Software Engineering, or a related field.  5+ years of experience in software engineering, with a focus on Generative AI, LLM, Machine Learning and web app development.  Experience in multi-agent orchestration framework (e.g. LangGraph, AutoGen, Agent Framework, ...).  Experience in RAG architectures and Vector databases (e.g. Azure AI Search, Pgvector, Weaviate, ...).  Experience in fine-tuning or instruction-tuning LLMs.  Solid understanding of software development methodologies (Agile, Scrum, etc.).  Good communication, collaboration, and interpersonal skills.  Strong problem-solving and analytical skills.  Ability to work independently and as part of a team in a fast-paced environment.  Proficiency in one or more of the following programming languages: Python, React, Typescript.    It Would Be Nice if You Have    Certifications in AWS and Azure architecture.  Experience in backend-end development.  Experience in CI/CD pipelines and cloud production deployment (Azure, AWS or GCP).    OPSWAT is an equal opportunity employer. We celebrate diversity and are committed to providing an environment where equal employment opportunities are extended to all employees and applicants, free of discrimination and harassment of any type. All employment decisions are based on individual qualifications, job requirements, and business needs without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other category protected by federal, state, or local laws.  Recruiting Agencies: we do not accept unsolicited resumes from third party agencies for any of our open positions. To submit resumes for our jobs, there must be a recruiting contract approved by our legal team and endorsed by both parties. We are currently not accepting additional 3rd party agencies at this time.  &nbsp;    
+                Apply for This Job
+                    AI Platform Architect   
+            Enterprise Platform
+                                    Vietnam
+                                    Summary     OPSWAT , a global leader in IT,  OT , and  ICS  critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life.      About the Role   The CTO Intelligence Hub is    OPSWAT   ’s internal AI-powered data platform; dashboards and APIs that give leadership real-time visibility into AI adoption, financial performance, customer health, and sales. The platform runs on a fleet of Flask, FastAPI, and Streamlit applications backed by a Fabric → Parquet → S3 data pipeline, all tied together by an agentic coding system where GitHub Issues become production pull requests in under three minutes.  As AI Platform Architect, you own the application layer. You design and build new intelligence products, evolve existing dashboards, and work  with  the AI coding pipeline — writing the specs, reviewing the plans, and guiding the implementation. You are the “human senior engineer” in a team where your main coding collaborator is Claude.   What You Will Own    Application architecture: Flask APIs, FastAPI microservices, Streamlit dashboards; schema and data-flow design across 12+ applications  Agentic coding pipeline: creating well-scoped GitHub Issues, reviewing AI-generated implementation plans, approving or refining, merging PRs; the pipeline (claude-coder) takes issues from triage to production    PR    in ~3 minutes for routine work  Data pipeline &amp; analytics: extending the Fabric → Parquet → S3 pipeline; designing new analytics (percentile ranking, quadrant analysis, trend computation); HR enrichment and data quality  Test-driven development: writing pytest spec suites that the AI implementer must satisfy; test files are the spec and cannot be modified by the AI  Claude API / CLI integration: building features that call Claude for inference (content generation, analysis,    RFP    answering); working with OAuth-based CLI inference and direct API patterns  UX &amp; visualisation: Plotly dashboards, Jinja2 templates, React/Vite prototypes; maintaining the  OPSWAT  brand system across all apps  Architecture documentation: keeping Confluence up to date as the system evolves; writing CLAUDE.md context files that teach the AI pipeline how each repo works  New product design: identifying gaps in current intelligence coverage and proposing, scoping, and shipping new internal tools    You Will Be a Strong Fit If You Have    3–7 years of Python backend development (Flask, FastAPI, or equivalent)  Strong data skills: pandas, SQL, Parquet, data modelling; you are comfortable designing a metrics pipeline from raw HR and usage data to ranked leader-board  Experience working with LLM APIs (OpenAI, Anthropic, or equivalent) in production  A test-first mindset: you write tests before code and believe the test suite is the specification  Clear written communication because your primary “pairing partner” reads GitHub Issues, your ability to write precise, unambiguous requirements directly determines output quality  Comfort reading and reviewing AI-generated code critically; you know when to approve, when to push back, and when to take the keyboard yourself  Experience with REST API design and documentation    Nice to Have    Streamlit or Plotly dashboard development  React / TypeScript (for UX prototypes)  Microsoft Fabric, Azure Data Warehouse, or similar cloud data platforms  Familiarity with GitHub Actions and CI/CD pipeline design  Experience building multi-language document processing (the  RFP  automation covers 14 languages)  Prompt engineering and system-prompt design for agentic workflows   OPSWAT  product knowledge (MetaDefender,    OESIS   , CDR - not required but helpful)      OPSWAT is an equal opportunity employer. We celebrate diversity and are committed to providing an environment where equal employment opportunities are extended to all employees and applicants, free of discrimination and harassment of any type. All employment decisions are based on individual qualifications, job requirements, and business needs without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other category protected by federal, state, or local laws.  Recruiting Agencies: we do not accept unsolicited resumes from third party agencies for any of our open positions. To submit resumes for our jobs, there must be a recruiting contract approved by our legal team and endorsed by both parties. We are currently not accepting additional 3rd party agencies at this time.  &nbsp;    
+                Apply for This Job
+                    Data Engineer   
+            Enterprise Data
+                                    Vietnam
+                                    Summary     OPSWAT , a global leader in IT,  OT , and  ICS  critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life.   &nbsp;   The Position    The Data Engineering team is a vital component of OPSWAT's technology division, responsible for building and maintaining the foundational data infrastructure that supports the entire organization. The team's mission is to create a scalable, reliable, and secure data platform on Microsoft Azure, enabling data-driven decision-making across all business units. This involves designing and managing data warehouses and data lakes, developing robust data integration pipelines, and ensuring the quality and accessibility of data assets. A key strategic initiative for the team is the development and implementation of a Master Data Management (MDM) layer, which will play a critical role in enhancing data consistency and accuracy across various systems and applications. &nbsp;    What You Will be Doing    Design and Maintenance of Azure Data Warehouse/Data Lake:
+  Ensuring the performance, reliability, and security of the data platform, requiring proactive monitoring and optimization.  Evaluate and implementing strategies to optimize the data warehouse and data lake for cost-effectiveness and efficiency, aligning with best practices for Azure data management&nbsp;  Development of ETL/ELT pipelines on Azure, utilizing tools such as Azure Data Factory and Azure Databricks, to ingest and transform data from a variety of sources.  Implementing data quality rules and processes to ensure the accuracy and reliability of the data within the platform  Optimize data storage &amp; computing resources for cost efficiency  Proactively identify pipeline bottlenecks and performance issues    Development and Implementation of Master Data Management (MDM) Layer: A key responsibility is to research and recommend suitable MDM tools and technologies available within the Azure ecosystem. Our goal is to establish a "single source of truth" for critical data entities, ensuring consistency and quality across all connected systems.  Collaboration and Communication: The individual will work closely with product teams, sales and revenue operations, customer experience, and other stakeholders across the organization to understand their data requirements and deliver effective solutions that meet their needs. This requires the ability to explain complex technical concepts in a layman terms to non-technical audiences effectively.  Risk management: ensure data warehouse availability &amp; resiliency (during service outage, network issues, unexpected high loads, external attacks, disaster recovery, etc.)  Define effective and measurable KPIs for the team and individual team members  Team resource management &amp; Key Man Dependency mitigations  Strategic planning (at least 3 quarters in advance on team roadmap and vision)  Study new technologies &amp; industry trends and propose appropriate solutions for company’s need    What We Need from You&nbsp;    Bachelor's degree in Computer Science, Data Engineering, or a related field.  Minimum of 3 years of proven experience in data warehouse/data lake design, implementation. This experience should include hands-on work with core Azure data services such as Azure Data Lake, Azure Synapse Analytics, and Azure SQL Database. &nbsp;  Extensive experience with ETL/ELT tools within the Azure ecosystem, including Azure Data Factory and Azure Databricks. &nbsp;  A strong understanding of database architecture principles, encompassing both relational databases (e.g., Azure SQL Database, Azure Synapse Analytics) and the concepts of NoSQL databases for handling unstructured data.&nbsp;  Experience in integrating data from multiple SaaS applications, including Salesforce, Hubspot, Netsuite, HRIS (e.g., Workday, ADP), and ZoomInfo.&nbsp;&nbsp;  Experience in researching and implementing Master Data Management (MDM) solutions.  Strong problem-solving, analytical, and troubleshooting skills are essential for this role.    It Would be Nice if You Had    Good written and verbal communication skills, including the ability to collaborate effectively with cross-functional teams, are required.  Experience with real-time data streaming technologies such as Azure Event Hubs or Kafka.  Experience with DevOps practices and tools for automating data pipelines, such as Azure DevOps and CI/CD pipelines.  Experience working in a Scrum Agile team.   &nbsp;   OPSWAT is an equal opportunity employer. We celebrate diversity and are committed to providing an environment where equal employment opportunities are extended to all employees and applicants, free of discrimination and harassment of any type. All employment decisions are based on individual qualifications, job requirements, and business needs without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other category protected by federal, state, or local laws.  Recruiting Agencies: we do not accept unsolicited resumes from third party agencies for any of our open positions. To submit resumes for our jobs, there must be a recruiting contract approved by our legal team and endorsed by both parties. We are currently not accepting additional 3rd party agencies at this time.  &nbsp;    
+                Apply for This Job
+                    Director of Supply Chain   
+            Supply Chain
+                                    Hungary
+                                    Summary     OPSWAT , a global leader in IT,  OT , and  ICS  critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life.    The Position   OPSWAT is a global leader in critical infrastructure protection — trusted by governments, defense agencies, and enterprise organizations across the world. We build technology that keeps the world's most sensitive environments secure. Our Veszprém office is a strategic hub for our European and global operations, and this role sits at the center of that growth.  We are building — not inheriting. This is a hands-on  Director role  for a builder-operator who can architect a world-class supply chain capability from the ground up and run it with precision. You will own the full picture: strategy, QA/QC, warehouse execution, vendor relationships, compliance, and team development. If you thrive in environments where you create the playbook and then execute it, this is your role.  If you’re interested in working as a  Director of Supply Chain  at OPSWAT, please apply, and we will get in touch!   You Will Have the Opportunity to     Build and Scale Supply Chain Capability   Architect and implement scalable supply chain processes, systems, and vendor networks to support OPSWAT's hardware growth trajectory across EMEA and globally.  Define the operating model — from sourcing through delivery — and build the infrastructure to sustain it.     Hands-On QA/QC Leadership   Lead quality assurance and control across hardware assembly, imaging, testing, and packaging.  Ensure every unit shipped meets OPSWAT's functional, security, and branding standards — no exceptions.     Warehouse Execution and Fulfillment   Oversee daily warehouse operations: inventory control, ERP data accuracy, and end-to-end fulfillment workflows.  Drive operational discipline in a fast-paced, high-volume environment.     Cross-Functional Collaboration   Partner with Product Management to align supply chain execution with product specifications and launch timelines.  Work alongside Creative and GTM teams to ensure packaging and branding deliver a premium customer experience.     Vendor and Logistics Management   Build and manage strategic relationships with suppliers, carriers, and logistics partners across Europe and internationally.  Ensure full compliance with EU and international export regulations and hardware-specific controls     Shipping and Customs Management   Manage end-to-end shipping operations — domestic and cross-border — ensuring on-time delivery at optimal cost.  Navigate customs processes, import/export documentation, and trade compliance requirements across multiple jurisdictions.  Partner with freight forwarders and customs brokers to resolve issues proactively and keep shipments moving.     Operational Metrics and Continuous Improvement   Define and track KPIs across procurement, fulfillment, and QA/QC.  Launch continuous improvement initiatives that raise quality standards and operational efficiency.     Team Leadership   Hire, mentor, and lead a high-performing team of supply chain and warehouse professionals based in Veszprém.  Build a team culture rooted in ownership, precision, and pride in work.      What We are Looking For    Bachelor's degree in Supply Chain Management, Engineering, Business, or a related field; MBA preferred.  10+ years of supply chain operations experience, ideally in hardware or technology — with a track record of building capabilities, not just running them.  Direct experience with global logistics, procurement, and fulfillment operations.  Deep familiarity with ERP systems, particularly NetSuite, demand planning, and inventory control.  Hands-on knowledge of hardware QA/QC — assembly, imaging, testing, and packaging.  Strong command of EU export regulations, international trade compliance, and hardware-specific controls.  Fluency in English required; Hungarian language skills are an advantage.  Comfortable leading through ambiguity in a high-growth, fast-moving environment.    Why You'll Love Working Here    Strategic impact: You will build something that matters — a supply chain capability that directly enables OPSWAT's global hardware mission.  Global reach: Work closely with teams across North America, Europe, and Asia-Pacific.  Ownership culture: At OPSWAT, we trust our people to lead. You will have the autonomy to build, decide, and execute.  Mission-driven work: Our technology protects critical infrastructure worldwide. The work has real stakes — and real meaning.  Competitive compensation, comprehensive benefits package, and professional development support.    OPSWAT is an equal opportunity employer. We celebrate diversity and are committed to providing an environment where equal employment opportunities are extended to all employees and applicants, free of discrimination and harassment of any type. All employment decisions are based on individual qualifications, job requirements, and business needs without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other category protected by federal, state, or local laws.  Recruiting Agencies: we do not accept unsolicited resumes from third party agencies for any of our open positions. To submit resumes for our jobs, there must be a recruiting contract approved by our legal team and endorsed by both parties. We are currently not accepting additional 3rd party agencies at this time.  &nbsp;    
+                Apply for This Job
+                    Director of Supply Chain - Singapore   
+            Supply Chain
+                                    Singapore
+                                    Summary     OPSWAT , a global leader in IT,  OT , and  ICS  critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life.    The Position   OPSWAT is a global leader in critical infrastructure protection — trusted by governments, defense agencies, and enterprise organizations across the world. We build technology that keeps the world's most sensitive environments secure. Our Singapore office is a strategic hub for our APAC and global operations, and this role sits at the center of that growth.  We are building — not inheriting. This is a hands-on&nbsp; Director role &nbsp;for a builder-operator who can architect a world-class supply chain capability from the ground up and run it with precision. You will own the full picture: strategy, QA/QC, warehouse execution, vendor relationships, compliance, and team development. If you thrive in environments where you create the playbook and then execute it, this is your role.  If you’re interested in working as a&nbsp; Director of Supply Chain &nbsp;at OPSWAT, please apply, and we will get in touch!   You Will Have the Opportunity to     Build and Scale Supply Chain Capability   Architect and implement scalable supply chain processes, systems, and vendor networks to support OPSWAT's hardware growth trajectory across APAC and globally.  Define the operating model — from sourcing through delivery — and build the infrastructure to sustain it.     Hands-On QA/QC Leadership   Lead quality assurance and control across hardware assembly, imaging, testing, and packaging.  Ensure every unit shipped meets OPSWAT's functional, security, and branding standards — no exceptions.     Warehouse Execution and Fulfillment   Oversee daily warehouse operations: inventory control, ERP data accuracy, and end-to-end fulfillment workflows.  Drive operational discipline in a fast-paced, high-volume environment.     Cross-Functional Collaboration   Partner with Product Management to align supply chain execution with product specifications and launch timelines.  Work alongside Creative and GTM teams to ensure packaging and branding deliver a premium customer experience.     Vendor and Logistics Management   Build and manage strategic relationships with suppliers, carriers, and logistics partners across APAC and internationally.  Ensure full compliance with APAC and international export regulations and hardware-specific controls     Shipping and Customs Management   Manage end-to-end shipping operations — domestic and cross-border — ensuring on-time delivery at optimal cost.  Navigate customs processes, import/export documentation, and trade compliance requirements across multiple jurisdictions.  Partner with freight forwarders and customs brokers to resolve issues proactively and keep shipments moving.     Operational Metrics and Continuous Improvement   Define and track KPIs across procurement, fulfillment, and QA/QC.  Launch continuous improvement initiatives that raise quality standards and operational efficiency.     Team Leadership   Hire, mentor, and lead a high-performing team of supply chain and warehouse professionals based in Singapore.  Build a team culture rooted in ownership, precision, and pride in work.      What We are Looking For    Bachelor's degree in Supply Chain Management, Engineering, Business, or a related field; MBA preferred.  10+ years of supply chain operations experience, ideally in hardware or technology — with a track record of building capabilities, not just running them.  Direct experience with global logistics, procurement, and fulfillment operations.  Deep familiarity with ERP systems, particularly NetSuite, demand planning, and inventory control.  Hands-on knowledge of hardware QA/QC — assembly, imaging, testing, and packaging.  Strong command of APAC export regulations, international trade compliance, and hardware-specific controls.  Fluency in English required; other language skills are an advantage.  Comfortable leading through ambiguity in a high-growth, fast-moving environment.    Why You'll Love Working Here    Strategic impact: You will build something that matters — a supply chain capability that directly enables OPSWAT's global hardware mission.  Global reach: Work closely with teams across North America, Europe, and Asia-Pacific.  Ownership culture: At OPSWAT, we trust our people to lead. You will have the autonomy to build, decide, and execute.  Mission-driven work: Our technology protects critical infrastructure worldwide. The work has real stakes — and real meaning.  Competitive compensation, comprehensive benefits package, and professional development support.   &nbsp;  &nbsp;   OPSWAT is an equal opportunity employer. We celebrate diversity and are committed to providing an environment where equal employment opportunities are extended to all employees and applicants, free of discrimination and harassment of any type. All employment decisions are based on individual qualifications, job requirements, and business needs without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other category protected by federal, state, or local laws.  Recruiting Agencies: we do not accept unsolicited resumes from third party agencies for any of our open positions. To submit resumes for our jobs, there must be a recruiting contract approved by our legal team and endorsed by both parties. We are currently not accepting additional 3rd party agencies at this time.  &nbsp;    
+                Apply for This Job
+                    GTM System Engineer   
+            Enterprise Platform
+                                    Vietnam
+                                    Summary     OPSWAT , a global leader in IT,  OT , and  ICS  critical infrastructure cybersecurity, delivers an end-to-end platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks, secure their devices, and ensure compliance. Over the last 20 years our commitment to innovative technology has earned the trust of more than 1,700 organizations, governments, and institutions globally, solidifying our role in protecting the world’s critical infrastructure and securing our way of life.   &nbsp;    The Position     We are looking for an experienced and passionate    GTM System Engineer    to join our team. The ideal candidate will have solid software engineering fundamentals,  4     &nbsp; years of hands-on development experience   , and the ability to confidently work on complex back-end and front-end tasks. You will be a key contributor responsible for&nbsp;maintaining, customizing, and building new modules, as well as designing and implementing complex Business Process Management (BPM) workflows.&nbsp;You'll&nbsp;collaborate effectively with&nbsp;stakeholders&nbsp;to deliver high-quality, scalable CRM solutions that align with business goals.  &nbsp;     Key Responsibilities   &nbsp;     Develop,&nbsp;maintain, and debug complex customizations (custom modules, advanced logic hooks, workflows, and API integrations) in SugarCRM.  &nbsp;    Implement robust front-end customizations using Sugar's Sidecar framework. Utilize and extend architectural components like Logic Hooks, Extensions, and the Job Queue to implement specialized business logic.  &nbsp;    Independently design, implement, and&nbsp;maintain&nbsp;complex, multi-stage business workflows and automation using SugarCRM's Advanced Workflow (BPM) tool.  &nbsp;    Lead and&nbsp;participate&nbsp;in code reviews, ensuring adherence to best practices, coding standards, and maintainability.  &nbsp;    Analyze requirements, provide estimates, and deliver high-quality solutions on time.  &nbsp;    Stay updated with industry trends, especially in PHP, JavaScript, MySQL, and CRM technologies.  &nbsp;      Required Skills and Qualifications   &nbsp;     We seek candidates with a proven&nbsp;track record&nbsp;in software development and advanced transferable CRM experience.  &nbsp;     5 years   &nbsp;of professional experience in software development, with significant and deep experience customizing a major CRM platform (Salesforce, Dynamics, or similar).  &nbsp;    Expert&nbsp;proficiency&nbsp;in&nbsp;   PHP and JavaScript   &nbsp;(including ES6+), as well as MySQL, HTML, and CSS.&nbsp;Experience with React or other modern JavaScript frameworks (Angular, Vue) is a big plus.  &nbsp;    Deep understanding of MVC architecture and hands-on experience developing and integrating with RESTful APIs.  &nbsp;    Advanced familiarity with core CRM concepts, including designing and&nbsp;modifying&nbsp;modules, security models, and complex system configuration.  &nbsp;    Proven&nbsp;track record&nbsp;in&nbsp;administer,&nbsp;designing and implementing multi-stage business process automation/workflows (equivalent to BPM in SugarCRM).  &nbsp;    Strong problem-solving skills and a proactive mindset. Good at communication in English, with the ability to work independently, and collaborate effectively in a distributed team environment.  &nbsp;     OPSWAT is an equal opportunity employer. We celebrate diversity and are committed to providing an environment where equal employment opportunities are extended to all employees and applicants, free of discrimination and harassment of any type. All employment decisions are based on individual qualifications, job requirements, and business needs without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other category protected by federal, state, or local laws.  Recruiting Agencies: we do not accept unsolicited resumes from third party agencies for any of our open positions. To submit resumes for our jobs, there must be a recruiting contract approved by our legal team and endorsed by both parties. We are currently not accepting additional 3rd party agencies at this time.  &nbsp;    
+                Apply for This Job
+                            Solutions
+                            <a href="https://www.opswat.com/solutions/file-security" class="link-white"
+                                        >File Security   <a href="https://www.opswat.com/solutions/storage-security" class="link-white"
+                                        >Storage Security   <a href="https://www.opswat.com/solutions/cloud-security" class="link-white"
+                                        >Cloud Security   <a href="https://www.opswat.com/blog/mastering-software-supply-chain-security" class="link-white"
+                                        >Supply Chain Security   <a href="https://www.opswat.com/products/metadefender/ndr" class="link-white"
+                                        >MetaDefender NDR   <a href="https://www.opswat.com/solutions/peripheral-removable-media" class="link-white"
+                                        >Peripheral &amp; Removable Media Protection   <a href="https://www.opswat.com/solutions/zero-trust-access" class="link-white"
+                                        >Secure Access   <a href="https://www.opswat.com/solutions/zero-day-detection" class="link-white"
+                                        >Zero-Day Detection   <a href="https://www.opswat.com/solutions/email-security" class="link-white"
+                                        >Email Security   <a href="https://www.opswat.com/solutions/managed-file-transfer" class="link-white"
+                                        >Managed File Transfer   <a href="https://www.opswat.com/solutions/ot-cps-protection" class="link-white"
+                                        >OT &amp; Cyber-Physical Systems   <a href="https://www.opswat.com/solutions/cross-domain" class="link-white"
+                                        >Cross Domain Solutions   <a href="https://www.opswat.com/products/metadefender/netwall" class="link-white"
+                                        >Data Diodes &amp; Security Gateways   <a href="https://www.opswat.com/solutions/oem" class="link-white"
+                                        >OEM   <a href="https://www.opswat.com/solutions/portable-malware-scanning" class="link-white"
+                                        >Portable Malware Scanning   <a href="https://www.opswat.com/solutions" class="link-white"
+                                        >View All Solutions       
+                            Products
+                            <a href="https://www.opswat.com/products" class="link-white"
+                                        >View All Products           
+                            Technologies
+                            <a href="https://www.opswat.com/technologies" class="link-white"
+                                        >View All Technologies       
+                            Support &amp; Services
+                            <a href="https://www.opswat.com/support/contact-support" class="link-white"
+                                        >Contact Support   <a href="https://my.opswat.com/support-services" class="link-white"
+                                         target="_blank" rel="noopener">Create a Case   <a href="https://www.opswat.com/services/technical-account-management" class="link-white"
+                                        >Technical Account Management   <a href="https://www.opswat.com/services/professional-services" class="link-white"
+                                        >Professional Services   <a href="https://www.opswat.com/services/professional-services/managed-my-opswat" class="link-white"
+                                        >Managed My OPSWAT   <a href="https://www.opswat.com/services/professional-services/implementation-services" class="link-white"
+                                        >Implementation Services   <a href="https://my.opswat.com/support-services" class="link-white"
+                                         target="_blank" rel="noopener">My OPSWAT Portal   <a href="https://www.opswat.com/docs" class="link-white"
+                                        >Technical Documentation   <a href="https://www.opswat.com/services/training" class="link-white"
+                                        >Training           
+                            Academy
+                            <a href="https://opswatacademy.com/company" class="link-white"
+                                         target="_blank" rel="noopener">About Academy   <a href="https://opswatacademy.com/courses" class="link-white"
+                                         target="_blank" rel="noopener">Certifications   <a href="https://opswatacademy.com/onsite-training" class="link-white"
+                                         target="_blank" rel="noopener">Onsite Training   <a href="https://opswatacademy.com/scholarship-program" class="link-white"
+                                         target="_blank" rel="noopener">Scholarship Program   <a href="https://opswatacademy.com/authorized-training-program" class="link-white"
+                                         target="_blank" rel="noopener">Authorized Training Program   <a href="https://opswatacademy.com/resources" class="link-white"
+                                         target="_blank" rel="noopener">Resources       
+                            Company
+                            <a href="https://www.opswat.com/company/about" class="link-white"
+                                        >About   <a href="/company/about#executive-management" class="link-white"
+                                        >Management Team   <a href="https://www.opswat.com/customers" class="link-white"
+                                        >Customers   <a href="https://www.opswat.com/newsletter-signup" class="link-white"
+                                        >Newsletter Signup   <a href="https://www.opswat.com/legal/compliance-certifications" class="link-white"
+                                        >Product Compliance &amp; Certifications   <a href="https://www.opswat.com/careers" class="link-white"
+                                        >Careers   <a href="https://www.opswat.com/careers/open-positions" class="link-white"
+                                        >Open Positions   <a href="https://www.opswat.com/contact" class="link-white"
+                                        >Contact Us           
+                            Partners
+                            <a href="https://www.opswat.com/partners/certification" class="link-white"
+                                        >Certification   <a href="https://www.opswat.com/partners/technology" class="link-white"
+                                        >Technology Partners   <a href="https://www.opswat.com/partners/channel-partners" class="link-white"
+                                        >Channel Partner Program       
+                            Resources
+                            <a href="/blog" class="link-white"
+                                        >Blog   <a href="/customers#customer-stories" class="link-white"
+                                        >Customer Success Stories   <a href="https://www.opswat.com/company/press-releases" class="link-white"
+                                        >Press Releases   <a href="https://www.opswat.com/company/in-the-news" class="link-white"
+                                        >In the News   <a href="https://www.opswat.com/events" class="link-white"
+                                        >Events   <a href="https://www.opswat.com/webinars" class="link-white"
+                                        >Webinars   <a href="/resources?types=dataSheets" class="link-white"
+                                        >Datasheets   <a href="/resources?types=whitePapers" class="link-white"
+                                        >White Papers   <a href="https://www.opswat.com/research-center" class="link-white"
+                                        >Research Center   <a href="https://www.opswat.com/free-tools" class="link-white"
+                                        >Free Tools             
+                            Solutions
+                            <a href="https://www.opswat.com/solutions/file-security" class="link-white"
+                                        >File Security   <a href="https://www.opswat.com/solutions/storage-security" class="link-white"
+                                        >Storage Security   <a href="https://www.opswat.com/solutions/cloud-security" class="link-white"
+                                        >Cloud Security   <a href="https://www.opswat.com/blog/mastering-software-supply-chain-security" class="link-white"
+                                        >Supply Chain Security   <a href="https://www.opswat.com/products/metadefender/ndr" class="link-white"
+                                        >MetaDefender NDR   <a href="https://www.opswat.com/solutions/peripheral-removable-media" class="link-white"
+                                        >Peripheral &amp; Removable Media Protection   <a href="https://www.opswat.com/solutions/zero-trust-access" class="link-white"
+                                        >Secure Access   <a href="https://www.opswat.com/solutions/zero-day-detection" class="link-white"
+                                        >Zero-Day Detection   <a href="https://www.opswat.com/solutions/email-security" class="link-white"
+                                        >Email Security   <a href="https://www.opswat.com/solutions/managed-file-transfer" class="link-white"
+                                        >Managed File Transfer   <a href="https://www.opswat.com/solutions/ot-cps-protection" class="link-white"
+                                        >OT &amp; Cyber-Physical Systems   <a href="https://www.opswat.com/solutions/cross-domain" class="link-white"
+                                        >Cross Domain Solutions   <a href="https://www.opswat.com/products/metadefender/netwall" class="link-white"
+                                        >Data Diodes &amp; Security Gateways   <a href="https://www.opswat.com/solutions/oem" class="link-white"
+                                        >OEM   <a href="https://www.opswat.com/solutions/portable-malware-scanning" class="link-white"
+                                        >Portable Malware Scanning   <a href="https://www.opswat.com/solutions" class="link-white"
+                                        >View All Solutions       
+                            Products
+                            <a href="https://www.opswat.com/products" class="link-white"
+                                        >View All Products       
+                            Technologies
+                            <a href="https://www.opswat.com/technologies" class="link-white"
+                                        >View All Technologies       
+                            Support &amp; Services
+                            <a href="https://www.opswat.com/support/contact-support" class="link-white"
+                                        >Contact Support   <a href="https://my.opswat.com/support-services" class="link-white"
+                                         target="_blank" rel="noopener">Create a Case   <a href="https://www.opswat.com/services/technical-account-management" class="link-white"
+                                        >Technical Account Management   <a href="https://www.opswat.com/services/professional-services" class="link-white"
+                                        >Professional Services   <a href="https://www.opswat.com/services/professional-services/managed-my-opswat" class="link-white"
+                                        >Managed My OPSWAT   <a href="https://www.opswat.com/services/professional-services/implementation-services" class="link-white"
+                                        >Implementation Services   <a href="https://my.opswat.com/support-services" class="link-white"
+                                         target="_blank" rel="noopener">My OPSWAT Portal   <a href="https://www.opswat.com/docs" class="link-white"
+                                        >Technical Documentation   <a href="https://www.opswat.com/services/training" class="link-white"
+                                        >Training           
+                            Academy
+                            <a href="https://opswatacademy.com/company" class="link-white"
+                                         target="_blank" rel="noopener">About Academy   <a href="https://opswatacademy.com/courses" class="link-white"
+                                         target="_blank" rel="noopener">Certifications   <a href="https://opswatacademy.com/onsite-training" class="link-white"
+                                         target="_blank" rel="noopener">Onsite Training   <a href="https://opswatacademy.com/scholarship-program" class="link-white"
+                                         target="_blank" rel="noopener">Scholarship Program   <a href="https://opswatacademy.com/authorized-training-program" class="link-white"
+                                         target="_blank" rel="noopener">Authorized Training Program   <a href="https://opswatacademy.com/resources" class="link-white"
+                                         target="_blank" rel="noopener">Resources       
+                            Company
+                            <a href="https://www.opswat.com/company/about" class="link-white"
+                                        >About   <a href="/company/about#executive-management" class="link-white"
+                                        >Management Team   <a href="https://www.opswat.com/customers" class="link-white"
+                                        >Customers   <a href="https://www.opswat.com/newsletter-signup" class="link-white"
+                                        >Newsletter Signup   <a href="https://www.opswat.com/legal/compliance-certifications" class="link-white"
+                                        >Product Compliance &amp; Certifications   <a href="https://www.opswat.com/careers" class="link-white"
+                                        >Careers   <a href="https://www.opswat.com/careers/open-positions" class="link-white"
+                                        >Open Positions   <a href="https://www.opswat.com/contact" class="link-white"
+                                        >Contact Us       
+                            Partners
+                            <a href="https://www.opswat.com/partners/certification" class="link-white"
+                                        >Certification   <a href="https://www.opswat.com/partners/technology" class="link-white"
+                                        >Technology Partners   <a href="https://www.opswat.com/partners/channel-partners" class="link-white"
+                                        >Channel Partner Program       
+                            Resources
+                            <a href="/blog" class="link-white"
+                                        >Blog   <a href="/customers#customer-stories" class="link-white"
+                                        >Customer Success Stories   <a href="https://www.opswat.com/company/press-releases" class="link-white"
+                                        >Press Releases   <a href="https://www.opswat.com/company/in-the-news" class="link-white"
+                                        >In the News   <a href="https://www.opswat.com/events" class="link-white"
+                                        >Events   <a href="https://www.opswat.com/webinars" class="link-white"
+                                        >Webinars   <a href="/resources?types=dataSheets" class="link-white"
+                                        >Datasheets   <a href="/resources?types=whitePapers" class="link-white"
+                                        >White Papers   <a href="https://www.opswat.com/research-center" class="link-white"
+                                        >Research Center   <a href="https://www.opswat.com/free-tools" class="link-white"
+                                        >Free Tools         ©2026 OPSWAT Inc. All rights reserved. OPSWAT, MetaDefender, Metascan, MetaAccess, the OPSWAT Logo, Trust no File. Trust No Device., OPSWAT Academy, Protecting the World's Critical Infrastructure, Deep CDR™ Technology, InQuest, the InQuest Logo, DFI, RetroHunt, Deep File Inspection, and Join the Hunt are trademarks of OPSWAT Inc. Third party trademarks are the property of their respective owners.   Legal  Privacy Policy  
+                            Manage Cookie Preferences
+                          Your California Privacy Choices                                                 Platform           
+                                                    Menu
+                                                     Platform       MetaDefender Platform           
+                                                                        Platform
+                                                                         MetaDefender Platform       MetaDefender Technology Stack        My OPSWAT Portal        My OPSWAT Central Management        Performance        Deployments        Compliance        Visit our Labs           File Security           
+                                                                        Platform
+                                                                         File Security       MetaDefender Core        MetaDefender ICAP Server           Storage Security           
+                                                                        Platform
+                                                                         Storage Security       MetaDefender Storage Security           Cloud Security           
+                                                                        Platform
+                                                                         Cloud Security       MetaDefender Cloud        ICAP Cloud        Storage Cloud        Salesforce Cloud           Supply Chain Security           
+                                                                        Platform
+                                                                         Supply Chain Security       Hardware Supply Chain        Software Supply Chain           Network Detection &amp; Response           
+                                                                        Platform
+                                                                         Network Detection &amp; Response       MetaDefender NDR        InSights C2        InSights TI        InSights OSINT           Peripheral &amp; Removable Media Protection           
+                                                                        Platform
+                                                                         Peripheral &amp; Removable Media Protection       MetaDefender Kiosk        MetaDefender Media Firewall        MetaDefender Endpoint           Secure Access           
+                                                                        Platform
+                                                                         Secure Access       My OPSWAT Central Management        MetaDefender Network Access Control           Zero-Day Detection           
+                                                                        Platform
+                                                                         Zero-Day Detection       MetaDefender Aether        MetaDefender Aether for Cloud        MetaDefender Aether for Core        MetaDefender Threat Intelligence           Email Security           
+                                                                        Platform
+                                                                         Email Security       MetaDefender Email Gateway Security        MetaDefender Cloud Email Security           Managed File Transfer           
+                                                                        Platform
+                                                                         Managed File Transfer       MetaDefender Managed File Transfer (MFT)           OT and Cyber-Physical Systems           
+                                                                        Platform
+                                                                         OT and Cyber-Physical Systems       MetaDefender OT Security        MetaDefender OT Access        MetaDefender Industrial Firewall        MetaDefender Drive        MetaDefender Drive with Smart Touch           Cross Domain Solutions        Data Diodes &amp; Security Gateways           
+                                                                        Platform
+                                                                         Data Diodes &amp; Security Gateways       MetaDefender Optical Diode        MetaDefender Unidirectional Security Gateway        MetaDefender Bilateral Security Gateway        MetaDefender Transfer Guard           OEM Solutions           
+                                                                        Platform
+                                                                         OEM Solutions       OESIS Framework           Portable Malware Scanning           
+                                                                        Platform
+                                                                         Portable Malware Scanning       MetaDefender Drive        MetaDefender Drive with Smart Touch              Technology           
+                                                    Menu
+                                                     Technology       Technology Overview           
+                                                                        Technology
+                                                                         Technology Overview       Predictive Alin AI        Metascan™ Multiscanning        Deep CDR™ Technology        File Type Detection™        Proactive DLP™        Adaptive Sandbox        Threat Intelligence        SBOM        File-Based Vulnerability Assessment        Country of Origin        Archive Extraction           Research Center           Services           
+                                                    Menu
+                                                     Services       Services Overview        Technical Account Management          Professional Services           
+                                                                        Services
+                                                                         Professional Services       Managed My OPSWAT        Implementation Services             Training Services          Support           
+                                                                        Services
+                                                                         Support       Contact Support        My OPSWAT Portal          Create a Case                Academy           
+                                                    Menu
+                                                     Academy       OPSWAT Academy Overview           
+                                                                        Academy
+                                                                         OPSWAT Academy Overview       About Academy        Certifications          Onsite Training        Resources             Partner Program           
+                                                                        Academy
+                                                                         Partner Program       Scholarship Program          Authorized Training Program          CPE Credits by ISC2                Partners           
+                                                    Menu
+                                                     Partners         OPSWAT Endpoint Security Certification           
+                                                                        Partners
+                                                                         OPSWAT Endpoint Security Certification       Certification Levels &amp; Criteria        Certified Products             Channel Partners Program           
+                                                                        Partners
+                                                                         Channel Partners Program       Channel Program Application        Partner Portal          Channel Partner Locator             Technology Partners        OPSWAT Academy Partner Program           
+                                                                        Partners
+                                                                         OPSWAT Academy Partner Program       Scholarship Program          Authorized Training Program                Resources           
+                                                    Menu
+                                                     Resources         Resource Center           
+                                                                        Resources
+                                                                         Resource Center       Resource Library        Customer Success Stories        Datasheets        Resource Kits        White Papers        Video          Technical Docs             Events &amp; Webinars           
+                                                                        Resources
+                                                                         Events &amp; Webinars       In Person Events        Webinars        On-demand Webinars             Research Center           
+                                                                        Resources
+                                                                         Research Center       Research Center Library        Deep CDR™ Technology Report        Anti-malware Market Share Report        Package Efficacy Report             Free Tools           
+                                                                        Resources
+                                                                         Free Tools       Free Tools Library        MetaDefender Access Free Trial        MetaDefender Endpoint        MetaDefender Aether Utilities        MetaDefender Cloud        OPSWAT File Security for Chrome        MetaDefender Plugin for TeamCity        MetaDefender Plugin for Jenkins        OPSWAT Security Score              Company           
+                                                    Menu
+                                                     Company       OPSWAT Labs          About OPSWAT           
+                                                                        Company
+                                                                         About OPSWAT       Management Team        Compliance &amp; Certification        Made In The USA        Contact Us             News and Media Center           
+                                                                        Company
+                                                                         News and Media Center       In the News        Press Releases             Customers          Careers           
+                                                                        Company
+                                                                         Careers       Open Positions        Cybersecurity Fellowship Program        Vietnam Internship Program        Hungary Internship Program                                              
+            Menu
+                Search      Get Started    Blog    Careers    Support    Docs             Loading...         <span type="button"
+                class="position-absolute z-1"
+                data-bs-dismiss="modal"
+                aria-label="Close"
+                style="top: 24px; right: 24px;">             Schedule a Meeting      <iframe class="rounded-bottom-4" src="about:blank"
+                width="100%" height="100%" frameborder="0" allowfullscreen>          
+	AOS.init({duration: 800});
+    htmx.config.requestClass = 'loading';
+     {"@context":"https://schema.org","@graph":[{"@type":"Organization","image":{"@type":"ImageObject","url":"https://static.opswat.com/uploads/images/we-are-hiring.png"},"mainEntityOfPage":"https://www.opswat.com/jobs/4685248005","name":"Infrastructure & CloudOps Engineer","url":"https://www.opswat.com/jobs/4685248005"},{"@id":"https://www.opswat.com#identity","@type":"Organization","address":{"@type":"PostalAddress","addressCountry":"US","addressLocality":"Tampa","addressRegion":"Florida","postalCode":"33607","streetAddress":"5411 Skycenter Dr, Ste 900"},"description":"OPSWAT, a global leader in IT, OT, and ICS critical infrastructure cybersecurity, has continuously evolved an end-to-end solutions platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks and ensure compliance. Empowered by a “Trust no file. Trust no device.™” philosophy, OPSWAT solves customers’ challenges around the world with solutions and patented technologies across every level of their infrastructure, securing their networks, data, and devices, and preventing known and unknown threats, zero-day attacks, and malware.","founder":"Benny Czarny","foundingDate":"2002","image":{"@type":"ImageObject","height":"72","url":"https://static.opswat.com/uploads/logos/OPSWAT_logo-RGB-blue.png","width":"202"},"logo":{"@type":"ImageObject","height":"60","url":"https://static.opswat.com/uploads/logos/_600x60_fit_center-center_82_none/OPSWAT_logo-RGB-blue.png?mtime=1615536785","width":"168"},"name":"OPSWAT","sameAs":["https://twitter.com/opswat","https://www.facebook.com/OPSWAT","https://www.linkedin.com/company/opswat","https://www.youtube.com/user/opswat1","https://www.instagram.com/opswat"],"url":"https://www.opswat.com"},{"@id":"https://www.opswat.com#creator","@type":"Organization","description":"OPSWAT, a global leader in IT, OT, and ICS critical infrastructure cybersecurity, has continuously evolved an end-to-end solutions platform that gives public and private sector organizations and enterprises the critical advantage needed to protect their complex networks and ensure compliance. Empowered by a “Trust no file. Trust no device.™” philosophy, OPSWAT solves customers’ challenges around the world with solutions and patented technologies across every level of their infrastructure, securing their networks, data, and devices, and preventing known and unknown threats, zero-day attacks, and malware.","image":{"@type":"ImageObject","height":"72","url":"https://static.opswat.com/uploads/logos/OPSWAT_logo-RGB-blue.png","width":"202"},"logo":{"@type":"ImageObject","height":"60","url":"https://static.opswat.com/uploads/logos/_600x60_fit_center-center_82_none/OPSWAT_logo-RGB-blue.png?mtime=1615536785","width":"168"},"name":"OPSWAT","url":"https://www.opswat.com"},{"@type":"BreadcrumbList","description":"Breadcrumbs list","itemListElement":[{"@type":"ListItem","item":"https://www.opswat.com/","name":"Homepage","position":1}],"name":"Breadcrumbs"}]} 
+Grnhse.Iframe.load("4685248005");
+const jobDepartments = document.querySelectorAll('.departments');
+jobDepartments.forEach(item => formatJobItem(item));
+/*
+const jobContentDetail = document.querySelector('.job-content-detail');
+const listTitle = [
+    'The Position',
+    'What You Will Be Doing', 
+    'What We Need from You', 
+    'It Would Be Nice If You Had'
+];
+jobContentDetail.querySelectorAll('p > strong').forEach(item => {
+    if (listTitle.some(function(v) { return item.textContent.toLowerCase().indexOf(v.toLowerCase()) >= 0; })) {
+        if (item.parentElement.tagName == 'P') {
+            item.parentElement.classList.add('h3', 'pt-regular', 'mb-4');
+        }
+    }
+    // // console.log(['the position', 'what you will be doing', 'what we need from you', 'it would be nice if you had'].includes(item.textContent.toLowerCase()))
+    // // console.log(item.textContent.toLowerCase().includes(substr))
+    // if (!['the position', 'what you will be doing', 'what we need from you', 'it would be nice if you had'].includes(item.textContent.toLowerCase())) {
+    //     return;
+    // }
+})
+jobContentDetail.querySelector('.content-conclusion').classList.add('pt-regular');
+*/   
+ let meetingUpdateTimeout = null;
+    document.getElementById('meetingModal').addEventListener('hidden.bs.modal', function () {
+        const iframe = document.querySelector('#meetingModal iframe');
+        if (iframe) {
+            iframe.src = 'about:blank'; //clean up
+        }
+    });
+    window.botpress?.on('customEvent', (event) => {
+        if (event && event.eventType === "bookMeeting" && event.SDRMeetingURL) {
+            if (meetingUpdateTimeout) {
+                clearTimeout(meetingUpdateTimeout);
+            }
+            // Check valid URL format
+            if (!/^https:\/\/meetings\.salesloft\.com\//.test(event.SDRMeetingURL)) {
+                console.log('Invalid meeting URL:', event.SDRMeetingURL);
+                return;
+            }
+            const iframe = document.querySelector('#meetingModal iframe');
+            if (iframe) {
+                meetingUpdateTimeout = setTimeout(() => {
+                    if (iframe.src != event.SDRMeetingURL) {
+                        iframe.src = event.SDRMeetingURL;
+                    }
+                    const modal = new bootstrap.Modal(document.getElementById('meetingModal'));
+                    modal.show();
+                }, 500);
+            }
+        }
+    });
+document.addEventListener('DOMContentLoaded', function () {
+    // Step 1: Assign data-zone attributes to   >  
+    document.querySelectorAll('main > section').forEach((section, index) => {
+        section.setAttribute('data-zone', index + 1);
+    });
+    // Step 2: Define tracking rules
+    const gaTrackConfig = [
+        {selector: '.top-nav a', category: 'Top Nav', sectionId: 'top-nav', sectionZone: 'top-nav'},
+        {selector: '.main-nav a', category: 'Main Nav', sectionId: 'main-nav', sectionZone: 'main-nav'},
+        {selector: '.news-ticker a', category: 'Feature Bar', sectionId: 'feature-bar', sectionZone: 'feature-bar'},
+        {selector: '.blog-entry-latest-posts a', category: 'Blog Sidebar', sectionId: 'blog-latest', sectionZone: 'blog-latest'},
+        {selector: '.blog-entry-sidebar > a', category: 'Blog Promo', sectionId: 'blog-promo', sectionZone: 'blog-promo'},
+        {selector: '.worldnav a', category: 'World Nav', sectionId: 'worldnav', sectionZone: 'worldnav'},
+        {selector: 'footer a', category: 'Footer', sectionId: 'footer', sectionZone: 'footer'},
+        {
+            selector: 'main a:not(.worldnav a)', // Prevent duplicate tracking with worldnav
+            category: 'Body Copy' // Dynamic section info
+        }
+    ];
+    // Step 3: Delegated click listener for tracking
+    document.addEventListener('click', function (e) {
+        const link = e.target.closest('a');
+        if (!link || link.href.indexOf(window.location.host) === -1) return;
+        for (let item of gaTrackConfig) {
+            if (link.matches(item.selector)) {
+                let sectionId = item.sectionId || '';
+                let sectionZone = item.sectionZone || '';
+                if (item.category === 'Body Copy') {
+                    const section = link.closest('main section');
+                    if (section) {
+                        const zone = section.getAttribute('data-zone');
+                        sectionId = section.id || `zone-${zone}`;
+                        sectionZone = `zone-${zone}`;
+                    } else {
+                        sectionId = 'body-copy';
+                        sectionZone = 'body-copy';
+                    }
+                }
+                window.dataLayer = window.dataLayer || [];
+                window.dataLayer.push({
+                    event: 'Clicked Internal Link',
+                    category: item.category,
+                    label: link.href,
+                    sectionId: sectionId,
+                    sectionZone: sectionZone
+                });
+                break; // Stop checking after first match
+            }
+        }
+    });
+});
+async function initBotpress() {
+    try {
+        const response = await fetch('/api/geolocation');
+        if (!response.ok) {
+            throw new Error(`Error Geo Res: ${response.status}`);
+        }
+        const res = await response.json();
+        console.log('Webchat is initializing.');
+        window.botpress.init({
+            botId: 'b78c6809-bbaf-45f3-ba3e-96f371025604',
+            configuration: {
+                composerPlaceholder: 'Write a message',
+                botName: 'Ozzy',
+                botAvatar: 'https://static.opswat.com/uploads/logos/ozzy.webp',
+                botDescription:
+                    "I'm OPSWAT's chatbot! I can help you find information on OPSWAT Products and Services.",
+                website: {},
+                email: {},
+                phone: {},
+                termsOfService: {},
+                privacyPolicy: {
+                    title: 'https://www.opswat.com/legal/privacy-policy',
+                    link: 'https://www.opswat.com/legal/privacy-policy',
+                },
+                color: '#1756CA',
+                variant: 'soft',
+                themeMode: 'light',
+                fontFamily: 'SimplonNorm',
+                radius: 1,
+                showPoweredBy: false,
+                additionalStylesheetUrl: '/assets/botpress.min.css',
+            },
+            clientId: 'c45ae1f9-c1ec-48ea-a088-402ff98fdaca',
+            user: {
+                data: {
+                    country: res.country,
+                    pageUrl: window.location.href,
+                    pageTitle: document.title,
+                    utmCampaign: getCookie('utm_campaign'),
+                    utmMedium: getCookie('utm_medium'),
+                    utmSource: getCookie('utm_source'),
+                    utmContent: getCookie('utm_content'),
+                    utmTerm: getCookie('utm_term'),
+                },
+            },
+        });
+        console.log('Webchat is initialized.');
+    } catch (error) {
+        console.error('Error Botpress:', error);
+    }
+}
+initBotpress();
+        const CHAT_CONFIG = {
+    POPUP_DELAY: 4000,
+    MESSAGE_DELAY: 3000,
+    CHAT_CS_POPUP_CLOSED: 'chatCSPopupClosed',
+    CHAT_BOTPRESS_CLOSED: 'chatBotpressClosed',
+    CHAT_BOTPRESS_OPENED: 'chatBotpressOpened',
+    TIME_HIDDEN_IFRAME: 5000,
+};
+// Pure function to create popup HTML
+const createPopupHTML = () => `
+             Hey there! 
+             I'm Ozzy, your OPSWAT virtual assistant. How can I help you secure what's critical today? 
+            I am looking for Product Information
+            I need Product Support
+            I'd like to talk to Sales
+         This conversation is recorded for quality assurance purposes. See our   Privacy Policy  . 
+`;
+const detectWindowContext = () => {
+    const isNewWindow = window.opener !== null ||
+        (!document.referrer || !document.referrer.includes(window.location.hostname));
+    const isNewTabInSameWindow = !window.opener &&
+        document.referrer &&
+        document.referrer.includes(window.location.hostname);
+    return { isNewWindow, isNewTabInSameWindow };
+};
+const shouldHidePopup = () => {
+    try {
+        const chatPopupClosed = localStorage.getItem(CHAT_CONFIG.CHAT_CS_POPUP_CLOSED);
+        if (chatPopupClosed !== 'true') return false;
+        const chatBotpressOpned = localStorage.getItem(CHAT_CONFIG.CHAT_BOTPRESS_OPENED);
+        const { isNewTabInSameWindow } = detectWindowContext();
+        if (chatPopupClosed === 'true' && chatBotpressOpned !== 'true' && !isNewTabInSameWindow) return false;
+        return true;
+    } catch (error) {
+        localStorage.removeItem(CHAT_CONFIG.CHAT_CS_POPUP_CLOSED);
+        return false;
+    }
+};
+const getInitialVisibility = () => {
+    const isMobile = window.innerWidth <= 768 || /Mobi|Android/i.test(navigator.userAgent);
+    if (isMobile) return false; // Hide on mobile devices
+    if (window.botpress?.state === 'opened') return false;
+    if (shouldHidePopup()) return false;
+    return true;
+};
+const createPopupElement = () => {
+    const popup = document.createElement('div');
+    popup.className = 'chat-popup position-fixed d-flex flex-column py-4 px-12 bg-white rounded-4 overflow-hidden';
+    popup.id = 'chatPopup';
+    popup.innerHTML = createPopupHTML();
+    if (!getInitialVisibility()) {
+        popup.classList.add('hidden');
+    }
+    return popup;
+};
+const createMessageHandler = (message) => () => {
+    handleListeningToClosePopup();
+    window.botpress?.open();
+    setTimeout(async () => {
+        await window.botpress.sendMessage(message);
+    }, CHAT_CONFIG.MESSAGE_DELAY);
+};
+const attachEventListeners = (popup) => {
+    const closeBtn = popup.querySelector('#csBtnClose');
+    const productBtn = popup.querySelector('#csBtnProduct');
+    const questionBtn = popup.querySelector('#csBtnQuestion');
+    const salesBtn = popup.querySelector('#csBtnTalkSale');
+    closeBtn?.addEventListener('click', () => { handleCSClosePopupClicked(popup), handleHiddenIframeBpFabListener(false) });
+    productBtn?.addEventListener('click', createMessageHandler("I am looking for Product Information"));
+    questionBtn?.addEventListener('click', createMessageHandler('I need Product Support'));
+    salesBtn?.addEventListener('click', createMessageHandler("I'd like to talk to Sales"));
+};
+const setupIframeListener = () => {
+    setTimeout(() => {
+        const iframe = document.querySelector('iframe.bpFab');
+        if (!iframe) return;
+        const iframeDoc = iframe.contentDocument || iframe.contentWindow?.document;
+        const btOpenChat = iframeDoc?.documentElement?.getElementsByClassName("bpReset bpFabContainer");
+        btOpenChat?.[0]?.addEventListener('click', handleListeningToClosePopup);
+    }, CHAT_CONFIG.POPUP_DELAY);
+};
+const initializeChatPopup = () => {
+    // Create and setup popup
+    const popup = createPopupElement();
+    document.body.appendChild(popup);
+    // Attach event listeners
+    attachEventListeners(popup);
+    // Setup iframe listener
+    setupIframeListener();
+    //check hidden Iframe BpFab
+    if (!popup.classList.contains('hidden')) {
+        handleHiddenIframeBpFabListener(true);
+    }
+    else if (popup.classList.contains('hidden')) {
+        handleShowIframeBpOpenBotpress();
+    }
+    // Store reference globally
+    window.chatPopupInstance = { popup };
+    return popup;
+};
+const handleSettingLocalStoreCSPopup = () => {
+    localStorage.setItem(CHAT_CONFIG.CHAT_CS_POPUP_CLOSED, true);
+}
+const handleListeningToClosePopup = () => {
+    const csBtnClose = document.querySelector('#csBtnClose');
+    csBtnClose?.click();
+    handleSettingLocalStoreCSPopup();
+    localStorage.setItem(CHAT_CONFIG.CHAT_BOTPRESS_CLOSED, false);
+};
+const handleCSClosePopupClicked = (popup) => {
+    popup?.classList?.add('hidden')
+    handleSettingLocalStoreCSPopup();
+};
+const handleShowIframeBpFabListener = () => {
+    window.botpress?.on('webchat:opened', () => {
+        localStorage.setItem(CHAT_CONFIG.CHAT_BOTPRESS_CLOSED, false);
+        localStorage.setItem(CHAT_CONFIG.CHAT_BOTPRESS_OPENED, true);
+    });
+    window.botpress.on('webchat:closed', () => {
+        var iframe = document.querySelector('iframe.bpFab');
+        iframe?.removeAttribute("hidden");
+        localStorage.setItem(CHAT_CONFIG.CHAT_BOTPRESS_CLOSED, true);
+    });
+};
+const handleHiddenIframeBpFabListener = (prNeedHidden) => {
+    setTimeout(() => {
+        var iframe = document.querySelector('iframe.bpFab');
+        if (iframe) {
+            var iframeDoc = iframe.contentDocument || iframe.contentWindow?.document;
+            let btOpenChat = iframeDoc.documentElement?.getElementsByClassName("bpReset bpFabContainer")
+            if (btOpenChat && btOpenChat[0] && prNeedHidden) {
+                iframe.setAttribute("hidden", prNeedHidden);
+            }
+            else if (btOpenChat && btOpenChat[0] && !prNeedHidden) {
+                iframe.removeAttribute("hidden");
+            }
+        }
+    }, 100);
+};
+const handleShowIframeBpOpenBotpress = () => {
+    const chatPopupClosed = localStorage.getItem(CHAT_CONFIG.CHAT_CS_POPUP_CLOSED);
+    const chatBoxOpened = localStorage.getItem(CHAT_CONFIG.CHAT_BOTPRESS_OPENED);
+    const chatBoxClosed = localStorage.getItem(CHAT_CONFIG.CHAT_BOTPRESS_CLOSED);
+    if (chatBoxClosed === 'true') {
+        //open IframeBpFab
+        handleHiddenIframeBpFabListener(false);
+    }
+    const { isNewTabInSameWindow } = detectWindowContext();
+    if (window.botpress?.state !== 'opened' && chatPopupClosed == 'true' && chatBoxOpened == 'true') {
+        if (chatBoxClosed == 'true' && isNewTabInSameWindow) {
+            return;
+        }
+        handleHiddenIframeBpFabListener(false);
+        window.botpress?.open();
+    }
+};
+document.addEventListener('DOMContentLoaded', () => {
+    setTimeout(() => {
+        initializeChatPopup();
+    }, CHAT_CONFIG.TIME_HIDDEN_IFRAME);
+    handleShowIframeBpFabListener();
+});   

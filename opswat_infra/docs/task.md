@@ -1,0 +1,21 @@
+# IEAP Simulation Project Tasks
+
+- [x] 1. **Project Reorganization**
+  - [x] 1.1. Move project to `C:\Project\opswat_infra` and create `docs` folder.
+  - [x] 1.2. Refactor existing Terraform, Ansible, and app stubs to fit new architecture.
+- [x] 2. **Orchestration & Scale (Docker Compose 20+ Services)**
+  - [x] 2.1. Create mock microservices (Python/FastAPI APIs, React/HTML mock frontends, Worker scripts).
+  - [x] 2.2. Update `docker-compose.yml` to define 20 services with strict `deploy.resources` limits and `depends_on` sequential startup chains.
+- [x] 3. **Data Pipeline operations**
+  - [x] 3.1. Create `data-pipeline/extract_fabric.py` mimicking MSAL auth and Parquet export.
+  - [x] 3.2. Implement file locking (`data.lock`) and failure resume logic.
+- [x] 4. **Observability & Reliability**
+  - [x] 4.1. Write `observability/health_monitor.py` for 15-minute cron checks.
+  - [x] 4.2. Write `observability/watchdog.sh` for OOM/mount checks and simulated Telegram alerts.
+- [x] 5. **Security & Secrets**
+  - [x] 5.1. Implement dummy PAT rotation script interacting with SSM.
+  - [x] 5.2. Update Nginx configuration for advanced path routing and mock IP allowlisting.
+- [x] 6. **CI/CD**
+  - [x] 6.1. Update GitHub Actions to support path-based service deployments and health verifications.
+- [x] 7. **Documentation**
+  - [x] 7.1. Finalize `walkthrough.md` and copy all markdown artifacts into the `docs` folder.

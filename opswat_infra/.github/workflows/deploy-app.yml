@@ -1,0 +1,71 @@
+name: IEAP CI/CD Pipeline
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'services/**'
+      - 'nginx/**'
+      - 'docker-compose.yml'
+
+jobs:
+  detect-changes:
+    runs-on: self-hosted
+    outputs:
+      api: ${{ steps.filter.outputs.api }}
+      worker: ${{ steps.filter.outputs.worker }}
+      frontend: ${{ steps.filter.outputs.frontend }}
+    steps:
+      - uses: actions/checkout@v3
+      - uses: dorny/paths-filter@v2
+        id: filter
+        with:
+          filters: |
+            api: 'services/api/**'
+            worker: 'services/worker/**'
+            frontend: 'services/frontend/**'
+
+  deploy:
+    needs: detect-changes
+    runs-on: self-hosted
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v3
+
+      - name: Build and Deploy API Services
+        if: ${{ needs.detect-changes.outputs.api == 'true' }}
+        run: |
+          docker compose build api-1 api-2 api-3 api-4 api-5
+          docker compose up -d --no-deps api-1 api-2 api-3 api-4 api-5
+
+      - name: Build and Deploy Worker Services
+        if: ${{ needs.detect-changes.outputs.worker == 'true' }}
+        run: |
+          docker compose build worker-1 worker-2 worker-3 worker-4 worker-5
+          docker compose up -d --no-deps worker-1 worker-2 worker-3 worker-4 worker-5
+
+      - name: Build and Deploy Frontend Services
+        if: ${{ needs.detect-changes.outputs.frontend == 'true' }}
+        run: |
+          docker compose build frontend-1 frontend-2 frontend-3 frontend-4 frontend-5
+          docker compose up -d --no-deps frontend-1 frontend-2 frontend-3 frontend-4 frontend-5
+
+      - name: Post-Deploy Health Check
+        run: |
+          sleep 15
+          python3 observability/health_monitor.py
+
+      - name: Auto-Rollback on Failure
+        if: failure()
+        run: |
+          echo "Health check failed! Simulating rollback by redeploying previous images..."
+          # In a real scenario, this would revert the git commit or pull previous tags
+          docker compose up -d --force-recreate
+          echo "Rollback complete. Sending Telegram alert."
+          # python3 observability/telegram_alert.py "Rollback executed for recent deployment."
+
+      - name: Push Artifacts to S3 (Ministack)
+        run: |
+          tar -czf deployment_$(date +%s).tar.gz services/ docker-compose.yml
+          aws --endpoint-url=http://localhost:4566 s3 cp deployment_*.tar.gz s3://cto-hub-data-bucket/artifacts/

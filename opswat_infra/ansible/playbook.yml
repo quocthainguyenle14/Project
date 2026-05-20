@@ -1,0 +1,80 @@
+---
+- name: Configure Ubuntu VM for CTO Intelligence Hub
+  hosts: all
+  become: yes
+  vars:
+    github_runner_version: "2.316.1"
+    runner_user: "runner"
+
+  tasks:
+    - name: Update apt cache
+      apt:
+        update_cache: yes
+        cache_valid_time: 3600
+
+    - name: Install required dependencies
+      apt:
+        name:
+          - apt-transport-https
+          - ca-certificates
+          - curl
+          - software-properties-common
+          - jq
+        state: present
+
+    - name: Add Docker GPG key
+      apt_key:
+        url: https://download.docker.com/linux/ubuntu/gpg
+        state: present
+
+    - name: Add Docker APT repository
+      apt_repository:
+        repo: deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable
+        state: present
+
+    - name: Install Docker and Docker Compose
+      apt:
+        name:
+          - docker-ce
+          - docker-ce-cli
+          - containerd.io
+          - docker-compose-plugin
+        state: present
+
+    - name: Ensure Docker is started and enabled
+      service:
+        name: docker
+        state: started
+        enabled: yes
+
+    - name: Create runner user
+      user:
+        name: "{{ runner_user }}"
+        shell: /bin/bash
+        groups: docker
+        append: yes
+
+    - name: Create directory for GitHub Actions Runner
+      file:
+        path: "/home/{{ runner_user }}/actions-runner"
+        state: directory
+        owner: "{{ runner_user }}"
+        group: "{{ runner_user }}"
+
+    - name: Download GitHub Actions Runner
+      get_url:
+        url: "https://github.com/actions/runner/releases/download/v{{ github_runner_version }}/actions-runner-linux-x64-{{ github_runner_version }}.tar.gz"
+        dest: "/home/{{ runner_user }}/actions-runner/actions-runner.tar.gz"
+      become_user: "{{ runner_user }}"
+
+    - name: Extract GitHub Actions Runner
+      unarchive:
+        src: "/home/{{ runner_user }}/actions-runner/actions-runner.tar.gz"
+        dest: "/home/{{ runner_user }}/actions-runner/"
+        remote_src: yes
+      become_user: "{{ runner_user }}"
+
+    # Note: Configuring the runner requires a token, which should be done manually or via secure variables.
+    - name: Setup instructions for runner
+      debug:
+        msg: "Please switch to the runner user, navigate to /home/{{ runner_user }}/actions-runner, and run ./config.sh with your GitHub repository URL and token."

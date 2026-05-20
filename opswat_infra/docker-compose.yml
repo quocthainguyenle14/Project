@@ -1,0 +1,364 @@
+version: '3.8'
+services:
+  ministack:
+    image: ministackorg/ministack:latest
+    container_name: ministack
+    ports:
+    - 4566:4566
+    environment:
+    - SERVICES=s3,ssm,iam
+    - DEBUG=1
+    - DOCKER_HOST=unix:///var/run/docker.sock
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:4566/_localstack/health
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  db:
+    image: postgres:15-alpine
+    container_name: ieap_db
+    environment:
+    - POSTGRES_USER=ieap
+    - POSTGRES_PASSWORD=ieap
+    - POSTGRES_DB=ieap
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+    healthcheck:
+      test:
+      - CMD-SHELL
+      - pg_isready -U ieap
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  redis:
+    image: redis:7-alpine
+    container_name: ieap_redis
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    healthcheck:
+      test:
+      - CMD
+      - redis-cli
+      - ping
+      interval: 10s
+      timeout: 5s
+      retries: 5
+  oauth2-proxy:
+    image: quay.io/oauth2-proxy/oauth2-proxy:v7.4.0
+    container_name: oauth2_proxy
+    command:
+    - --provider=azure
+    - --client-id=${AZURE_CLIENT_ID}
+    - --client-secret=${AZURE_CLIENT_SECRET}
+    - --azure-tenant=${AZURE_TENANT_ID}
+    - --email-domain=*
+    - --upstream=http://api-core:8000
+    - --http-address=0.0.0.0:4180
+    - --cookie-secret=OAUTH2_PROXY_COOKIE_SECRET_32_BYTES_
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+  api-1:
+    build: ./services/api
+    container_name: ieap_api_1
+    environment:
+    - AWS_ENDPOINT_URL=http://ministack:4566
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ministack:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:8000/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+  worker-1:
+    build: ./services/worker
+    container_name: ieap_worker_1
+    environment:
+    - WORKER_ID=1
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  frontend-1:
+    build: ./services/frontend
+    container_name: ieap_frontend_1
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 32M
+  api-2:
+    build: ./services/api
+    container_name: ieap_api_2
+    environment:
+    - AWS_ENDPOINT_URL=http://ministack:4566
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ministack:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:8000/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+  worker-2:
+    build: ./services/worker
+    container_name: ieap_worker_2
+    environment:
+    - WORKER_ID=2
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  frontend-2:
+    build: ./services/frontend
+    container_name: ieap_frontend_2
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 32M
+  api-3:
+    build: ./services/api
+    container_name: ieap_api_3
+    environment:
+    - AWS_ENDPOINT_URL=http://ministack:4566
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ministack:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:8000/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+  worker-3:
+    build: ./services/worker
+    container_name: ieap_worker_3
+    environment:
+    - WORKER_ID=3
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  frontend-3:
+    build: ./services/frontend
+    container_name: ieap_frontend_3
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 32M
+  api-4:
+    build: ./services/api
+    container_name: ieap_api_4
+    environment:
+    - AWS_ENDPOINT_URL=http://ministack:4566
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ministack:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:8000/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+  worker-4:
+    build: ./services/worker
+    container_name: ieap_worker_4
+    environment:
+    - WORKER_ID=4
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  frontend-4:
+    build: ./services/frontend
+    container_name: ieap_frontend_4
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 32M
+  api-5:
+    build: ./services/api
+    container_name: ieap_api_5
+    environment:
+    - AWS_ENDPOINT_URL=http://ministack:4566
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+      ministack:
+        condition: service_healthy
+    healthcheck:
+      test:
+      - CMD
+      - curl
+      - -f
+      - http://localhost:8000/health
+      interval: 15s
+      timeout: 5s
+      retries: 3
+  worker-5:
+    build: ./services/worker
+    container_name: ieap_worker_5
+    environment:
+    - WORKER_ID=5
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+  frontend-5:
+    build: ./services/frontend
+    container_name: ieap_frontend_5
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 32M
+  nginx:
+    image: nginx:alpine
+    container_name: nginx_proxy
+    volumes:
+    - ./nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+    ports:
+    - 80:80
+    networks:
+    - ieap-network
+    deploy:
+      resources:
+        limits:
+          memory: 64M
+    depends_on:
+      oauth2-proxy:
+        condition: service_started
+      api-1:
+        condition: service_healthy
+networks:
+  ieap-network:
+    driver: bridge
